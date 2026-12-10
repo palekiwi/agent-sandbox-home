@@ -8,9 +8,7 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    # The QA module is still on the feat/qa-module branch (spabreaks/agent-sandbox#11).
-    # Drop the ?ref once it is merged.
-    agent-sandbox.url = "git+https://github.com/spabreaks/agent-sandbox?ref=feat/qa-module";
+    agent-sandbox.url = "git+https://github.com/spabreaks/agent-sandbox?ref=feat/jira-module";
   };
 
   outputs =
@@ -27,6 +25,7 @@
         # the path to your home.nix.
         modules = [
           agent-sandbox.homeManagerModules.qa
+          agent-sandbox.homeManagerModules.jira
           ./home.nix
         ];
 

@@ -76,4 +76,6 @@
 
   # Browser QA tools and the qa skill from agent-sandbox.
   spabreaks.qa.enable = true;
+
+  spabreaks.jira.enable = true;
 }
