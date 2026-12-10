@@ -6,11 +6,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1796881495,
-        "narHash": "sha256-ykiRBKJG4DIkMXOxTsKakuTew75t5cqT3bvlBqJyEtE=",
+        "lastModified": 1796885067,
+        "narHash": "sha256-b2pjE3Yd4+FQNarexidKoFz3M3p8qqsJJKN2ciafpyw=",
         "ref": "feat/jira-module",
-        "rev": "e63bac4e27e76c2b02955faeee6c3d46a3c8ce1b",
-        "revCount": 224,
+        "rev": "660290380646909e10b2be68934ef47cb700b164",
+        "revCount": 227,
         "type": "git",
         "url": "https://github.com/spabreaks/agent-sandbox"
       },
